@@ -4,6 +4,16 @@ All notable changes to DW Cleaner are documented here. Versions follow [Semantic
 
 ---
 
+## [1.6.5] — 2026-12-12
+
+### The Pictures full wipe is gone
+1.6.4 and every build before it carried a target that erased every file in `C:\Users\davew\Pictures`. It was a one-machine path, and a cleaner that deletes a photo library does not belong in a download.
+
+- The target and its warning are removed. Clean Everything no longer touches Pictures, or any other personal folder
+- Nothing else changed: the Store-app cache step still skips QSO One
+
+---
+
 ## [1.6.4] — 2026-12-12
 
 ### QSO One settings are no longer deleted

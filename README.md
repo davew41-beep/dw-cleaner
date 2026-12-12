@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.6.4-8a8f98" alt="Version 1.6.4">
+  <img src="https://img.shields.io/badge/version-1.6.5-8a8f98" alt="Version 1.6.5">
 </p>
 
 ---
@@ -45,8 +45,7 @@ It also clears caches, never settings:
 - Cookies and site sessions. Facebook, Google and the bank stay signed in.
 - Saved passwords and logins.
 - Bookmarks and browsing history.
-- Documents, Downloads, Music, Desktop, OneDrive, and any photo library outside
-  the folder you point it at.
+- Any personal folder: Pictures, Documents, Downloads, Music, Desktop, OneDrive.
 - DxO AI models, driver caches, game shader caches.
 
 The rule is enforced in code, not by good intentions:
@@ -88,23 +87,23 @@ installed: Windows 10 or 11, 64-bit.
 
 ---
 
-## What this build clears that other cleaners do not
+## Store apps, and the one app that needed a skip
 
-Store apps keep their cache in `LocalCache`. Most of them also keep their real
-data in `LocalState`, which this program leaves alone.
+Store apps keep their cache in `LocalCache`. Most of them keep their real data in
+`LocalState`, which this program leaves alone.
 
-One app, QSO One, keeps its settings, its database and its saved login inside
-`LocalCache`. Cleaning that folder therefore costs the user his setup. DW Cleaner
-1.6.4 skips the whole QSO One package, so a clean leaves that app as it is.
+QSO One is different: it keeps its settings, its database and its saved login
+inside `LocalCache`. Cleaning that folder cost the user his setup, so DW Cleaner
+skips the whole QSO One package.
 
 ---
 
-## Notes on this release
+## Pictures, and what changed in 1.6.5
 
-This program is the author's own daily cleaner, published as it is.
-
-Its Pictures target points at one fixed folder, `C:\Users\davew\Pictures`. On any
-other PC that folder does not exist, so the target does nothing.
+Older builds (1.6.4 and before) carried one hard-coded target that erased
+everything in `C:\Users\davew\Pictures`. It was made for one machine and does not
+belong in a download. It is gone from 1.6.5, and the confirmation box no longer
+warns about it.
 
 Free to use. It is donationware: Venmo [@Davew41](https://account.venmo.com/u/Davew41).
 Support: [dwhitepix.com](https://dwhitepix.com)
