@@ -4,6 +4,19 @@ All notable changes to DW Cleaner are documented here. Versions follow [Semantic
 
 ---
 
+## [1.6.6] — 2026-12-12
+
+### Empty a folder you choose
+Clean Everything is for junk. Some users also want a folder of their own emptied: an old export, a download dump, a temp folder on another drive. That is now a button of its own, and it never runs on its own.
+
+- **Add a Folder to Empty** opens a folder picker and shows how much is inside before anything is added
+- The folder goes into a short list on the window, and stays there until you empty it or close the app
+- **Empty These Folders** shows every path and the total size, and asks *Are you sure?* first. The answer starts at **No**
+- A whole drive, `Windows`, `Program Files`, `LocalAppData`, `AppData`, your profile root and the `Users` root are refused. Folders further inside are fine
+- Clean Everything still never touches a personal folder
+
+---
+
 ## [1.6.5] — 2026-12-12
 
 ### The Pictures full wipe is gone

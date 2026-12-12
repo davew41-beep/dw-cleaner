@@ -13,14 +13,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.6.5-8a8f98" alt="Version 1.6.5">
+  <img src="https://img.shields.io/badge/version-1.6.6-8a8f98" alt="Version 1.6.6">
 </p>
 
 ---
 
 ## What it does
 
-Two buttons.
+Three buttons.
 
 - **Clean Everything** - temp files, Windows Update download cache, Delivery
   Optimization, prefetch, Recycle Bin, thumbnail and icon caches, crash dumps,
@@ -37,6 +37,22 @@ It also clears caches, never settings:
   ComputeCache.
 - Store app caches: `TempState` and `AC\Temp`.
 - Developer caches: NuGet, pip, uv, npm.
+
+---
+
+## Empty a folder you choose
+
+Some folders are not junk, but you still want them cleared: an old export, a
+download dump, a temp folder on another drive.
+
+- **Add a Folder to Empty** opens the folder picker and shows the size before
+  anything is added.
+- The folder goes into a short list on the window. Nothing is deleted yet.
+- **Empty These Folders** shows every path and the total, then asks
+  *Are you sure?* The answer starts on **No**.
+- A whole drive, `Windows`, `System32`, `Program Files`, `AppData`,
+  `LocalAppData`, your profile root and the `Users` root are refused.
+- **Clean Everything** still never touches a personal folder.
 
 ---
 
